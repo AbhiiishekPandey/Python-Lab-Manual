@@ -1011,13 +1011,49 @@ body {
 ::-webkit-scrollbar-thumb  { background: var(--paper-line); border-radius:3px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--ink-light); }
 
-/* Responsive */
-@media (max-width:700px) {
-  .split-screen { grid-template-columns: 1fr; }
-  .page-content { padding: 40px 22px 40px 34px; }
-  .page::after { left:26px; }
-  .page-holes { width:22px; }
-  .cover-meta-row { gap:16px; }
+@media (max-width: 700px) {
+  #desk {
+    padding: 10px;
+  }
+  .page {
+    height: calc(100vh - 20px);
+    border-radius: 12px;
+  }
+  .split-screen { 
+    grid-template-columns: 1fr; 
+    gap: 16px;
+  }
+  .page-content { 
+    padding: 24px 16px 24px 34px !important; 
+  }
+  .page::after { 
+    left: 24px; 
+  }
+  .page-holes { 
+    width: 20px; 
+  }
+  .hole { 
+    width: 10px; 
+    height: 10px; 
+  }
+  
+  /* Shrink Cover Page items */
+  .cover-body { padding: 30px 15px; }
+  .cover-title-main { font-size: 11vw; }
+  .cover-meta-row { flex-direction: column; gap: 12px; text-align: center; }
+  
+  /* Shrink Inner Fonts & Tables */
+  .page-heading { font-size: 1.25rem; margin-bottom: 20px; }
+  .aim-text { font-size: 0.85rem; padding: 12px; }
+  .record-table tr td { padding: 10px 8px; font-size: 0.95rem; }
+  .record-table tr td:first-child { width: 120px; font-size: 0.8rem; }
+  .record-value-large { font-size: 1.05rem; }
+  
+  .code-block, .output-terminal { 
+    padding: 12px; 
+    font-size: 0.72rem; 
+    min-height: 200px;
+  }
 }
 </style>
 </head>
